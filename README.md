@@ -131,8 +131,8 @@ python QuSearch.py
 
 ## 👥 Authors
 
-* **Deborah Bambil**
 * **Patrícia Verdugo Pascoal**
+* **Deborah Bambil**
 * **Elíbio Leopoldo Rech Filho**
 * **Rayane Nunes Lima**
 * **Marco Antônio de Oliveira**
