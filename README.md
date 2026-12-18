@@ -9,20 +9,6 @@
 
 > **Need whole-genome scalability (kb, Mb, Gb+)?** Check out the scalable hybrid QRAM successor: **[QuRAM-search](https://github.com/INCTEngBio/QuRAM-search)**, which adds constant-memory $O(1)$ disk streaming, strictly orthogonal 2-qubit-per-base QROM encoding, blind Hamming-threshold oracles, and NISQ noise benchmarking.
 
----
-
-## 🏗️ Quantum Workflow
-
-```mermaid
-flowchart LR
-    A[4-Base Target Sample<br/>target_sequence&#91;:4&#93;] --> B[Hadamard Superposition<br/>4 Qubits]
-    B --> C[Grover Iterations 1..5<br/>Nucleotide Oracle + Diffuser]
-    C --> D[Aer qasm_simulator<br/>1,024 Shots / Iteration]
-    D --> E[Amplification Curve &<br/>Frequency Histogram]
-```
-
----
-
 ## ✨ Key Features
 
 * **Monolithic Grover Search Circuit:** Initializes a 4-qubit register in uniform superposition and applies iterative phase-kickback oracles (`nucleotide_oracle` with pre-compute, `MCXGate`, and uncompute stages) followed by Grover's diffusion operator (`diffuser`).
